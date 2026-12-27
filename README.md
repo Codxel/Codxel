@@ -2,7 +2,7 @@
 
 Data scientist and computer engineer in Santa Cruz, Bolivia (UTC-4). I work with Python, data pipelines, and workflow automation, and I am completing a Master's in Data Science and AI at UAGRM.
 
-Since 2024 I have worked on quality assurance for AI training data: first at Scale AI (Outlier), where I became a senior reviewer, and now as an AI Trainer QA at Greenlight.
+Since 2024 I have worked on quality assurance for AI training data, including as a senior reviewer at Scale AI (Outlier).
 
 ## Selected projects
 
